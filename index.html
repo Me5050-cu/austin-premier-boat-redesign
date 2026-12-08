@@ -145,7 +145,7 @@ p{margin:0}
 .close .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .close .btn{background:var(--ink);color:var(--paper)}
 .close .b-line{background:transparent;color:#041a15;border-color:#041a15}
-.close img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.close img,.close .cvid{border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%;display:block}
 footer{padding:30px max(5vw,16px);font-size:15px;color:var(--mut)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
 footer a{text-decoration:none}
@@ -327,7 +327,7 @@ footer a:hover{color:var(--paper)}
         <a class="btn b-line" href="https://www.instagram.com/austinpremierboat">@austinpremierboat</a>
       </div>
     </div>
-    <img src="m/lounge.jpg" alt="A guest relaxing on the back of the boat" loading="lazy">
+    <video class="cvid" autoplay muted loop playsinline preload="metadata" poster="m/boat-cliffs.jpg" aria-label="Our Centurion cruising Lake Austin under the 360 Bridge"><source src="m/lake-cruise.mp4" type="video/mp4"></video>
   </div>
 </section>
 
